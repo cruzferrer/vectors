@@ -1,0 +1,294 @@
+{
+    "rutina_periodizada": [
+        {
+            "semana": 1,
+            "fase": "Acumulación - Volumen Base",
+            "dias": [
+                {
+                    "dia_entrenamiento": "Día 1 - Upper",
+                    "grupos": [
+                        {
+                            "grupo_muscular": "Pecho",
+                            "ejercicios": [
+                                {
+                                    "nombre": "lever chest press",
+                                    "series": "4",
+                                    "repeticiones": "8-10",
+                                    "carga_notacion": "RPE 7",
+                                    "nota": "Enfócate en la contracción"
+                                }
+                            ]
+                        },
+                        {
+                            "grupo_muscular": "Espalda",
+                            "ejercicios": [
+                                {
+                                    "nombre": "archer pull up",
+                                    "series": "3",
+                                    "repeticiones": "5 por lado",
+                                    "carga_notacion": "RPE 7",
+                                    "nota": "Controla la bajada"
+                                }
+                            ]
+                        },
+                        {
+                            "grupo_muscular": "Hombros",
+                            "ejercicios": [
+                                {
+                                    "nombre": "dumbbell one arm shoulder press",
+                                    "series": "3",
+                                    "repeticiones": "8-10 por brazo",
+                                    "carga_notacion": "RPE 7",
+                                    "nota": "Mantén el core firme"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "dia_entrenamiento": "Día 2 - Lower",
+                    "grupos": [
+                        {
+                            "grupo_muscular": "Piernas",
+                            "ejercicios": [
+                                {
+                                    "nombre": "barbell full squat (back pov)",
+                                    "series": "4",
+                                    "repeticiones": "8-10",
+                                    "carga_notacion": "RPE 7",
+                                    "nota": "Profundidad antes que peso"
+                                }
+                            ]
+                        },
+                        {
+                            "grupo_muscular": "Isquiotibiales",
+                            "ejercicios": [
+                                {
+                                    "nombre": "band stiff leg deadlift",
+                                    "series": "3",
+                                    "repeticiones": "12",
+                                    "carga_notacion": "RPE 7",
+                                    "nota": "Cuida la espalda"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "dia_entrenamiento": "Día 3 - Upper",
+                    "grupos": [
+                        {
+                            "grupo_muscular": "Tríceps",
+                            "ejercicios": [
+                                {
+                                    "nombre": "ez barbell seated triceps extension",
+                                    "series": "3",
+                                    "repeticiones": "8-10",
+                                    "carga_notacion": "RPE 7",
+                                    "nota": "Sin bloqueo completo en la extensión"
+                                }
+                            ]
+                        },
+                        {
+                            "grupo_muscular": "Bíceps",
+                            "ejercicios": [
+                                {
+                                    "nombre": "dumbbell incline biceps curl",
+                                    "series": "3",
+                                    "repeticiones": "8-10 por brazo",
+                                    "carga_notacion": "RPE 7",
+                                    "nota": "No uses impulso"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "dia_entrenamiento": "Día 4 - Lower",
+                    "grupos": [
+                        {
+                            "grupo_muscular": "Cuádriceps",
+                            "ejercicios": [
+                                {
+                                    "nombre": "squat on bosu ball",
+                                    "series": "4",
+                                    "repeticiones": "10-12",
+                                    "carga_notacion": "RPE 7",
+                                    "nota": "Mantén el equilibrio"
+                                }
+                            ]
+                        },
+                        {
+                            "grupo_muscular": "Glúteos",
+                            "ejercicios": [
+                                {
+                                    "nombre": "dumbbell single leg squat",
+                                    "series": "3",
+                                    "repeticiones": "8 por pierna",
+                                    "carga_notacion": "RPE 7",
+                                    "nota": "Concentración en el músculo objetivo"
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "semana": 2,
+            "fase": "Acumulación - Incremento de Carga",
+            "dias": [
+                {
+                    "dia_entrenamiento": "Día 1 - Upper",
+                    "grupos": [
+                        {
+                            "grupo_muscular": "Pecho",
+                            "ejercicios": [
+                                {
+                                    "nombre": "lever chest press",
+                                    "series": "4",
+                                    "repeticiones": "8-10",
+                                    "carga_notacion": "RPE 8",
+                                    "nota": "Aumento ligero de carga"
+                                }
+                            ]
+                        },
+                        {
+                            "grupo_muscular": "Espalda",
+                            "ejercicios": [
+                                {
+                                    "nombre": "archer pull up",
+                                    "series": "3",
+                                    "repeticiones": "6 por lado",
+                                    "carga_notacion": "RPE 8",
+                                    "nota": "Intenta aumentar 1 rep"
+                                }
+                            ]
+                        },
+                        {
+                            "grupo_muscular": "Hombros",
+                            "ejercicios": [
+                                {
+                                    "nombre": "dumbbell one arm shoulder press",
+                                    "series": "3",
+                                    "repeticiones": "8-10 por brazo",
+                                    "carga_notacion": "RPE 8",
+                                    "nota": "Incrementa ligeramente el peso"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "dia_entrenamiento": "Día 2 - Lower",
+                    "grupos": [
+                        {
+                            "grupo_muscular": "Piernas",
+                            "ejercicios": [
+                                {
+                                    "nombre": "barbell full squat (back pov)",
+                                    "series": "4",
+                                    "repeticiones": "8-10",
+                                    "carga_notacion": "RPE 8",
+                                    "nota": "Añade peso respetando la forma"
+                                }
+                            ]
+                        },
+                        {
+                            "grupo_muscular": "Isquiotibiales",
+                            "ejercicios": [
+                                {
+                                    "nombre": "band stiff leg deadlift",
+                                    "series": "3",
+                                    "repeticiones": "12",
+                                    "carga_notacion": "RPE 8",
+                                    "nota": "Controla el movimiento"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "dia_entrenamiento": "Día 3 - Upper",
+                    "grupos": [
+                        {
+                            "grupo_muscular": "Tríceps",
+                            "ejercicios": [
+                                {
+                                    "nombre": "ez barbell seated triceps extension",
+                                    "series": "3",
+                                    "repeticiones": "8-10",
+                                    "carga_notacion": "RPE 8",
+                                    "nota": "Enfoca en la extensión completa"
+                                }
+                            ]
+                        },
+                        {
+                            "grupo_muscular": "Bíceps",
+                            "ejercicios": [
+                                {
+                                    "nombre": "dumbbell incline biceps curl",
+                                    "series": "3",
+                                    "repeticiones": "8-10 por brazo",
+                                    "carga_notacion": "RPE 8",
+                                    "nota": "Evita balancearte"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "dia_entrenamiento": "Día 4 - Lower",
+                    "grupos": [
+                        {
+                            "grupo_muscular": "Cuádriceps",
+                            "ejercicios": [
+                                {
+                                    "nombre": "squat on bosu ball",
+                                    "series": "4",
+                                    "repeticiones": "10-12",
+                                    "carga_notacion": "RPE 8",
+                                    "nota": "Foco en estabilidad"
+                                }
+                            ]
+                        },
+                        {
+                            "grupo_muscular": "Glúteos",
+                            "ejercicios": [
+                                {
+                                    "nombre": "dumbbell single leg squat",
+                                    "series": "3",
+                                    "repeticiones": "8 por pierna",
+                                    "carga_notacion": "RPE 8",
+                                    "nota": "Mejora la concentración en la carga"
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "semana": 3,
+            "fase": "Acumulación - Máximo Volumen",
+            "dias": [
+                {
+                    "dia_entrenamiento": "Día 1 - Upper",
+                    "grupos": []
+                }
+            ],
+            "nota": "Esta semana replica el esquema de la semana 2 pero enfocándote en alcanzar el máximo volumen posible, manteniendo o aumentando ligeramente las repeticiones o cargas donde sea posible. RPE puede alcanzar 9 en ejercicios clave."
+        },
+        {
+            "semana": 4,
+            "fase": "Descarga",
+            "dias": [
+                {
+                    "dia_entrenamiento": "Día 1 - Upper",
+                    "grupos": []
+                }
+            ],
+            "nota": "Reduce el volumen a la mitad. Usa las mismas cargas pero reduce las series a la mitad y las repeticiones un 20%. RPE 6. Este es un tiempo para la recuperación muscular activa."
+        }
+    ]
+}
