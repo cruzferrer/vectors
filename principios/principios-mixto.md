@@ -1,12 +1,20 @@
 # Principios Mixtos (Fuerza e Hipertrofia / "Powerbuilding")
 
-- **Objetivo Primario:** Ganar tamaño (Hipertrofia) mientras se gana fuerza máxima (Fuerza).
-- **Intensidad (Carga):** Variable (Ondulante).
-- **Notación de Esfuerzo (RPE/RIR):** Variable.
-- **Estructura (DUP - Periodización Ondulante Diaria):** El enfoque cambia cada día dentro de la misma semana.
-  - _Ejemplo (Día de Pierna A):_ Sentadilla (Enfoque Fuerza: 4 series de 3 reps @ RPE 8).
-  - _Ejemplo (Día de Pierna B):_ Sentadilla (Enfoque Hipertrofia: 3 series de 10 reps @ RIR 2).
-- **Estructura (Bloques):** El entrenamiento se divide en fases.
-  - _Mesociclo 1 (Acumulación):_ Foco en Hipertrofia (alto volumen, RIR 2-3).
-  - _Mesociclo 2 (Intensificación):_ Foco en Fuerza (bajo volumen, RPE 8-9).
-- **Ejercicios Clave:** Los levantamientos principales (Sentadilla, Banca, Muerto) se entrenan con esquemas de fuerza, y los ejercicios accesorios se entrenan con esquemas de hipertrofia.
+- **Objetivo Primario:** Conseguir ganancias significativas de fuerza mientras se mantiene o incrementa masa muscular mediante la combinación planificada de sesiones de fuerza y sesiones de hipertrofia.
+- **Intensidad (Carga):** Ondulante: días de alta intensidad con bajo volumen (fuerza) combinados con días de moderada intensidad y alto volumen (hipertrofia).
+- **Notación de Esfuerzo (RPE/RIR):** Usar RPE y RIR para gestionar fatiga: fuerza (RPE 7–9), hipertrofia (RIR 0–3 en series clave).
+
+## Estructura práctica
+
+- **Formato semanal común:** 3–6 días por semana. Ejemplo popular: PPL (Push/Pull/Legs) 6 días (o 3 días PPL rotando 1 día de descanso), o 4 días con combinación upper/lower.
+- **Ejemplo DUP sencillo:** Día A (fuerza pierna), Día B (hipertrofia empuje), Día C (fuerza tirón), Día D (hipertrofia pierna), etc.
+
+## Selección de ejercicios y preferencia por lo común
+
+- En PPL o programas mixtos, cuando se toca pecho, por defecto incluir `bench press`/`chest press` (barra o mancuerna) como ejercicio principal de empuje. Evitar usar ejercicios poco comunes (ej. lever press) salvo petición o disponibilidad de equipo.
+- Priorizar ejercicios que permitan una progresión sencilla, sean cómodos de aprender y ampliamente accesibles: bench press, incline dumbbell press, dumbbell rows, goblet squat, Romanian deadlift, overhead press, lat pulldown.
+
+## Indicaciones para la IA
+
+- La IA debe respetar el número de días que el usuario indique en el prompt: si el usuario pide N días, la rutina debe cubrir exactamente N días (o indicar explícitamente si alguno es de descanso). Si se sugiere PPL y N coincide con 3 o 6, usar la distribución clásica; si N es distinto, adaptar y marcar descansos necesarios.
+- Forzar ejercicios por defecto: cuando el usuario entrene pecho incluir `bench/chest press` en la selección de ejercicios a menos que el usuario pida una alternativa.

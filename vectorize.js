@@ -26,7 +26,9 @@ const openai = new OpenAI({ apiKey: OPENAI_API_KEY });
 
 // Usamos el modelo de embedding recomendado por OpenAI
 const MODEL_NAME = "text-embedding-ada-002";
-const KNOWLEDGE_DIR = path.join(process.cwd(), "principios"); // Usamos process.cwd() para la ruta
+// Buscamos archivos .md en la raíz del repo `vectors` y en la carpeta `principios`
+const ROOT_DIR = process.cwd();
+const PRINCIPIOS_DIR = path.join(ROOT_DIR, "principios");
 
 // ----------------------------------------------------
 // 1. FUNCIÓN PRINCIPAL DE VECTORIZACIÓN (CON OPENAI)
@@ -59,28 +61,41 @@ async function getEmbeddings(text) {
 async function importKnowledge() {
   console.log("Iniciando vectorización e importación de conocimiento...");
 
-  let files;
+  // Recolectar archivos .md tanto en la raíz como en la carpeta principios
+  let files = [];
+
   try {
-    files = fs
-      .readdirSync(KNOWLEDGE_DIR)
-      .filter((file) => file.endsWith(".md"));
+    const rootFiles = fs.readdirSync(ROOT_DIR).filter((f) => f.endsWith(".md"));
+
+    const principiosFiles = fs.existsSync(PRINCIPIOS_DIR)
+      ? fs.readdirSync(PRINCIPIOS_DIR).filter((f) => f.endsWith(".md"))
+      : [];
+
+    // Normalizar rutas: para archivos en principios prefijar la ruta
+    files = [
+      ...rootFiles.map((f) => ({ name: f, filePath: path.join(ROOT_DIR, f) })),
+      ...principiosFiles.map((f) => ({
+        name: f,
+        filePath: path.join(PRINCIPIOS_DIR, f),
+      })),
+    ];
   } catch (err) {
     console.error(
-      `ERROR: No se pudo leer el directorio '${KNOWLEDGE_DIR}'. Asegúrate de que existe.`
+      "ERROR: No se pudieron listar los archivos de conocimiento.",
+      err.message
     );
     return;
   }
 
   for (const file of files) {
-    const filePath = path.join(KNOWLEDGE_DIR, file);
-    const content = fs.readFileSync(filePath, "utf8");
+    const content = fs.readFileSync(file.filePath, "utf8");
 
-    console.log(`\nProcesando archivo: ${file}`);
+    console.log(`\nProcesando archivo: ${file.name}`);
 
     const embedding = await getEmbeddings(content);
 
     if (!embedding) {
-      console.log(`Saltando ${file} debido a error en la API.`);
+      console.log(`Saltando ${file.name} debido a error en la API.`);
       continue;
     }
 
@@ -90,9 +105,9 @@ async function importKnowledge() {
     });
 
     if (error) {
-      console.error(`ERROR al insertar ${file}:`, error.message);
+      console.error(`ERROR al insertar ${file.name}:`, error.message);
     } else {
-      console.log(`✅ Éxito al importar y vectorizar: ${file}`);
+      console.log(`✅ Éxito al importar y vectorizar: ${file.name}`);
     }
   }
 
